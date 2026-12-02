@@ -1,0 +1,1 @@
+Synthesizable Verilog design module
